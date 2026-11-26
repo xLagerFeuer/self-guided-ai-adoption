@@ -15,10 +15,10 @@ Help a working professional learn to use AI by completing a task they already do
 ## Set up a course
 
 1. Paste the entire manager meta-prompt into a fresh AI chat. Describe the role, recurring tasks, a representative workflow, target skills, available learning time, permitted tools and data, and the work products you need. A sanitized job description or existing procedure is enough to start.
-2. Review the proposed course. Check that its mandatory rules reflect your policy and that each required work product has practical acceptance criteria. Confirm which language versions to generate. The chat returns a matching HTML page and Markdown prompt for each selected language, as files or complete text to save.
+2. Review the proposed course. Check that its mandatory rules reflect your policy and that each required work product has practical acceptance criteria. Confirm which language versions to generate. The programme groups concrete tasks around practical outcomes. Each set has inputs, steps, a work product and a check the employee can apply. The chat returns a matching HTML page and Markdown prompt for each selected language, as files or complete text to save.
 3. Share the HTML and matching student prompt with the employee. The employee opens the page in a browser, optionally adds personal context, and pastes the full prepared prompt into a **fresh chat** in an approved tool. The employee can also start directly from the Markdown prompt.
 
-The AI tutor works through one task at a time and helps the employee check the output. The manager sets requirements and receives work products through the usual review process. The pilot needs no separate instructor, exam, certificate, or staff rating. Personal learning notes and screening responses stay with the employee.
+The AI tutor picks a relevant task set, works through one task at a time and helps the employee check the output. The manager sets requirements and receives work products through the usual review process. The pilot needs no separate instructor, exam, certificate, or staff rating. Personal learning notes and screening responses stay with the employee.
 
 ## Move between chats
 
@@ -28,7 +28,7 @@ The HTML runs locally without a server, account, or network requests. The extern
 
 ## Try the demo
 
-Download [README.html](demo/README.html) using GitHub’s raw-file download and open it in a browser. It uses a synthetic accounting case involving an incoming document batch, incomplete records and an amount mismatch. Try the start flow, or paste the [standalone student prompt](demo/student-prompt.md) into a fresh chat. The [Russian demo](demo/README.ru.html) has the same course and state format.
+Download [README.html](demo/README.html) using GitHub’s raw-file download and open it in a browser. The demo has five task sets covering workflow mapping, reconciliation, source checks and delegation, moving to a fresh chat, and finishing and improving a project. Start with the synthetic reconciliation in T02 to find a missing document and an amount mismatch. Try the start flow, or paste the [standalone student prompt](demo/student-prompt.md) into a fresh chat. The [Russian demo](demo/README.ru.html) has the same course and state format.
 
 ## Related work
 
